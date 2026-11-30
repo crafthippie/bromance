@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.5.1](https://github.com/crafthippie/bromance/compare/v3.5.0...v3.5.1) (2026-11-30)
+
+### Dependencies
+
+* **mise:** update dependency hugo to v0.171.0 ([#159](https://github.com/crafthippie/bromance/issues/159)) ([68b5bea](https://github.com/crafthippie/bromance/commit/68b5bea8f1d609fede886226f52c1a09a4f516b5))
+* **mise:** update dependency prek to v0.5.12 ([#158](https://github.com/crafthippie/bromance/issues/158)) ([0e5aa86](https://github.com/crafthippie/bromance/commit/0e5aa86c599be0e3705a0160c42b90e44f46845f))
+* **patch:** pin quay.io/crafthippie/bromance docker tag to 1a3ef85 ([#157](https://github.com/crafthippie/bromance/issues/157)) ([835469f](https://github.com/crafthippie/bromance/commit/835469f9f0dc329e936e9337afd723554a6364f1))
+
 ## [3.5.0](https://github.com/crafthippie/bromance/compare/v3.4.9...v3.5.0) (2026-11-23)
 
 ### Features
