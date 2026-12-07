@@ -26,6 +26,6 @@ secretGenerator:
 images:
   - name: minecraft-server
     newName: quay.io/crafthippie/bromance
-    newTag: 3.5.2
+    newTag: 3.5.2@sha256:2e1977ddb1d416ac76dc73a43ec6e5b2526cdb1e1b564c48aac1c22e97f7ed38
 
 ...
